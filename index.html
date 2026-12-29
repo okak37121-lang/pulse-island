@@ -4,12 +4,12 @@
 <title>Pulse Island — мини-плеер Яндекс Музыки для Windows</title>
 <meta name="description" content="Управляй Яндекс Музыкой поверх игры. Посмотри, как работает Pulse Island, и попробуй мини-плеер два часа бесплатно на Windows 11.">
 <meta name="theme-color" content="#070912"><link rel="icon" href="logo.svg">
-<link rel="stylesheet" href="style.css"><script defer src="demo.js"></script>
+<link rel="stylesheet" href="style.css?v=121"><script defer src="demo.js?v=121"></script>
 </head><body>
 <header><nav class="wrap"><a class="brand" href="#home"><img src="logo.svg" alt="" width="33" height="33">Pulse Island</a><div class="links"><a href="#inside">Интерфейс</a><a href="#start">Как начать</a><a href="#faq">Вопросы</a></div><a class="contact" href="https://t.me/Dark_Legendochka" target="_blank" rel="noopener noreferrer">Telegram <span>↗</span></a></nav></header>
 <main id="home">
 <section class="hero">
-<div class="intro"><span class="overline"><i></i> Windows 11 &nbsp; / &nbsp; x64 &nbsp; · &nbsp; v1.1.0</span>
+<div class="intro"><span class="overline"><i></i> Windows 11 &nbsp; / &nbsp; x64 &nbsp; · &nbsp; <a id="version" href="https://github.com/okak37121-lang/pulse-island/blob/main/latest.txt" title="Открыть выпуск на GitHub">v1.2.1 ↗</a></span>
 <h1>Pulse <em>Island</em></h1>
 <p>Переключай треки Яндекс Музыки,<br>не сворачивая игру.</p></div>
 <div class="stage">
@@ -18,8 +18,9 @@
 <img class="full" src="pro.png" width="972" height="316" alt="Развёрнутый Pulse Island Pro с обложкой и кнопками управления"><img class="mini" src="pro-mini.png" alt="Компактный плеер" width="436" height="86"></button></div>
 <div class="switch" aria-label="Версия на демонстрации"><button id="lite" aria-pressed="false">Free</button><button id="full" aria-pressed="true">Pro</button></div>
 <p class="demo-hint" id="hint">Нажми на плеер, чтобы свернуть</p>
-<a class="download" href="./PulseIslandPro.exe" download><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M1 2.8 9 1.7V9H1zm9.5-1.3L19 .4V9h-8.5zM1 10.5h8v7.4l-8-1zm9.5 0H19v9l-8.5-1.3z"/></svg>Скачать для Windows <span>↓</span></a>
+<a class="download" href="./PulseIslandPro.exe"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M1 2.8 9 1.7V9H1zm9.5-1.3L19 .4V9h-8.5zM1 10.5h8v7.4l-8-1zm9.5 0H19v9l-8.5-1.3z"/></svg>Скачать для Windows <span>↓</span></a>
 <p class="trial">2 часа бесплатно на одном устройстве · Нужен интернет</p>
+<p class="whatsnew"><a href="#minecraft">Minecraft без рамки ↘</a><a href="#updates">Как обновиться ↘</a></p>
 </section>
 <section class="wrap gallery" id="inside">
 <div class="copy">
@@ -31,6 +32,7 @@
 <button aria-pressed="false" data-page="1"><b>02</b> Мониторинг <span>↗</span></button>
 <button aria-pressed="false" data-page="2"><b>03</b> Таймеры <span>↗</span></button>
 <button aria-pressed="false" data-page="3"><b>04</b> Уведомления <span>↗</span></button>
+<button aria-pressed="false" data-page="4"><b>05</b> Обновления <span>↗</span></button>
 </div></div>
 <figure><div class="shot"><button id="zoom" aria-label="Увеличить скриншот"><img id="screen" src="page0.png" width="1628" height="1214" alt="Оформление Pulse Island Pro"></button></div>
 <figcaption id="caption" aria-live="polite">Настрой прозрачность, блик и цвета своей темы.</figcaption></figure>
@@ -43,9 +45,10 @@
 <details open><summary>Как работают бесплатные два часа?</summary><p>Free включает управление музыкой, обложку, стандартную тему и базовые анимации. Сервер выделяет время работы блоками по 30 секунд, в том числе когда Pulse скрыт в трее. Для остановки выбери «Выход». После двух часов потребуется ключ Pro.</p></details>
 <details><summary>Где активировать ключ?</summary><p>Нажми PRO на развёрнутом острове или «Активировать Pro» в меню трея. Введи ключ в приложении. Он привяжется к одной установке Windows. Скачивать новый файл не нужно.</p></details>
 <details><summary>Что доступно в Pro?</summary><p>Свои темы и Liquid Glass, таймер, секундомер, мониторинг, избранное и карточки событий. Для FPS нужны RTSS и совместимая игра, для GPU — видеокарта NVIDIA. Telegram и Discord должны показывать системные баннеры Windows.</p></details>
-<details><summary>Почему остров пропал в игре?</summary><p>Выбери в игре оконный режим без рамки. В Pro дополнительно проверь пункт «Показывать поверх игр» в меню острова.</p></details>
+<details id="minecraft"><summary>Как показать остров поверх Minecraft?</summary><p>В оконном режиме Pulse следует за игрой автоматически. Если в полноэкранном режиме остров не виден, вернись в окно через F11. Нажми Ctrl + Alt + F11 или выбери «Minecraft без рамки» в меню Pulse. Повторное нажатие вернёт рамку. В Pro также включи «Показывать поверх игр».</p></details>
+<details><summary>Как включить FPS и уведомления?</summary><p>FPS использует RivaTuner или встроенный PresentMon. Если Windows запрещает измерение, разреши сбор показателей производительности или запусти Pulse от имени администратора. Для Telegram и Discord включи системные баннеры Windows. Эксклюзивный полноэкранный режим может скрывать внешнее окно; используй оконный режим или без рамки.</p></details><details id="updates"><summary>Как получить обновление?</summary><p>С версий до 1.2 скачай новый EXE один раз и закрой прежнюю версию через трей. Начиная с 1.2.1 обе версии проверяют подписанные выпуски GitHub при запуске и каждые 12 часов. Для ручной проверки нажми правой кнопкой на остров и выбери «Проверить обновления». Перед установкой Pulse проверяет подпись выпуска и SHA-256 программы.</p></details>
 <details><summary>Для чего нужен интернет?</summary><p>Приложение передаёт серверу хеш идентификатора установки Windows для учёта времени, а в Pro также проверяет ключ. Сервер хранит привязку и остаток времени. Без подключения работа приостанавливается. Треки и тексты уведомлений на сервер лицензий не отправляются.</p></details>
-<details><summary>Как проверить файл?</summary><p>Версия 1.1.0 для Windows 11 x64. Файл без цифровой подписи издателя. Сравни SHA-256 скачанного EXE с этой суммой.</p><code>38654f59f1a5d1759f49b737a554f71631dcb2e82f943ff2cee9b3d06d99d953</code></details>
+<details><summary>Как проверить файл?</summary><p><span id="build">Версия 1.2.1</span> для Windows 11 x64. Файл без цифровой подписи издателя. Сравни SHA-256 скачанного EXE с этой суммой.</p><code id="digest">22aabc0f25539dc5a5c08e333706f607c6a23c844d80168d484561b6344c57b5</code></details>
 </div></section></main>
 <footer class="wrap"><a class="brand" href="#home"><img src="logo.svg" alt="" width="25" height="25">Pulse Island</a><a href="https://t.me/Dark_Legendochka" target="_blank" rel="noopener noreferrer">Написать автору в Telegram ↗</a></footer>
 <dialog id="modal"><button aria-label="Закрыть" id="close">×</button><img alt="Увеличенный скриншот настроек"></dialog>

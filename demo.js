@@ -17,7 +17,7 @@ function choose(pro){
 }
 byId('lite').onclick=()=>choose(false);
 byId('full').onclick=()=>choose(true);
-const captions=['Настрой прозрачность, блик и цвета своей темы.','Выбери показатели, которые хочешь видеть под островом.','Запусти таймер и секундомер независимо друг от друга.','Разреши карточки Telegram, Discord и подключённых наушников.'];
+const captions=['Настрой прозрачность, блик и цвета своей темы.','Выбери показатели, которые хочешь видеть под островом.','Запусти таймер и секундомер независимо друг от друга.','Разреши карточки Telegram, Discord и подключённых наушников.','Пример экрана обновлений: подключать канал больше не требуется.'];
 const options=document.querySelectorAll('[data-page]');
 for(const button of options)button.onclick=()=>{
  for(const b of options)b.setAttribute('aria-pressed',b===button);
@@ -73,3 +73,10 @@ function render(){
 let resize;
 window.addEventListener('resize',()=>{cancelAnimationFrame(resize);resize=requestAnimationFrame(render)});
 render();
+
+function openHelp(){
+ if(location.hash==='#minecraft'||location.hash==='#updates'){
+  const el=byId(location.hash.slice(1));el.open=true;el.scrollIntoView({block:'center'});
+ }
+}
+window.addEventListener('hashchange',openHelp);openHelp();
