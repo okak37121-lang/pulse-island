@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pulse Island — мини-плеер Яндекс Музыки для Windows</title>
+<meta name="description" content="Управляй Яндекс Музыкой поверх игры. Посмотри, как работает Pulse Island, и попробуй мини-плеер два часа бесплатно на Windows 11.">
+<meta name="theme-color" content="#070912"><link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="style.css"><script defer src="demo.js"></script>
+</head><body>
+<header><nav class="wrap"><a class="brand" href="#home"><img src="logo.svg" alt="" width="33" height="33">Pulse Island</a><div class="links"><a href="#inside">Интерфейс</a><a href="#start">Как начать</a><a href="#faq">Вопросы</a></div><a class="contact" href="https://t.me/Dark_Legendochka" target="_blank" rel="noopener noreferrer">Telegram <span>↗</span></a></nav></header>
+<main id="home">
+<section class="hero">
+<div class="intro"><span class="overline"><i></i> Windows 11 &nbsp; / &nbsp; x64 &nbsp; · &nbsp; v1.1.0</span>
+<h1>Pulse <em>Island</em></h1>
+<p>Переключай треки Яндекс Музыки,<br>не сворачивая игру.</p></div>
+<div class="stage">
+<canvas id="wave" aria-hidden="true"></canvas>
+<button id="player" aria-label="Свернуть демонстрационный плеер" title="Нажми, чтобы свернуть или развернуть">
+<img class="full" src="pro.png" width="972" height="316" alt="Развёрнутый Pulse Island Pro с обложкой и кнопками управления"><img class="mini" src="pro-mini.png" alt="Компактный плеер" width="436" height="86"></button></div>
+<div class="switch" aria-label="Версия на демонстрации"><button id="lite" aria-pressed="false">Free</button><button id="full" aria-pressed="true">Pro</button></div>
+<p class="demo-hint" id="hint">Нажми на плеер, чтобы свернуть</p>
+<a class="download" href="./PulseIslandPro.exe" download><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M1 2.8 9 1.7V9H1zm9.5-1.3L19 .4V9h-8.5zM1 10.5h8v7.4l-8-1zm9.5 0H19v9l-8.5-1.3z"/></svg>Скачать для Windows <span>↓</span></a>
+<p class="trial">2 часа бесплатно на одном устройстве · Нужен интернет</p>
+</section>
+<section class="wrap gallery" id="inside">
+<div class="copy">
+<p class="kicker">ВНУТРИ PULSE ISLAND PRO</p>
+<h2>Остров под&nbsp;тебя</h2>
+<p class="lead">Открой настройки средней кнопкой мыши и выбери, что останется перед глазами.</p>
+<div class="options">
+<button aria-pressed="true" data-page="0"><b>01</b> Оформление <span>↗</span></button>
+<button aria-pressed="false" data-page="1"><b>02</b> Мониторинг <span>↗</span></button>
+<button aria-pressed="false" data-page="2"><b>03</b> Таймеры <span>↗</span></button>
+<button aria-pressed="false" data-page="3"><b>04</b> Уведомления <span>↗</span></button>
+</div></div>
+<figure><div class="shot"><button id="zoom" aria-label="Увеличить скриншот"><img id="screen" src="page0.png" width="1628" height="1214" alt="Оформление Pulse Island Pro"></button></div>
+<figcaption id="caption" aria-live="polite">Настрой прозрачность, блик и цвета своей темы.</figcaption></figure>
+</section>
+<section class="wrap guide" id="start"><p class="kicker">ПЕРВЫЙ ЗАПУСК</p><h2>От загрузки до трека</h2>
+<div class="steps"><article><strong>01</strong><h3>Открой Pulse</h3><p>Запусти PulseIslandPro.exe. Если старая версия открыта, сначала выйди из неё через трей.</p></article>
+<article><strong>02</strong><h3>Включи музыку</h3><p>Запусти трек в приложении Яндекс Музыки для Windows. Наведи курсор на остров вверху экрана.</p></article>
+<article><strong>03</strong><h3>Управляй с острова</h3><p>Меняй громкость колёсиком, переключай треки стрелками. Щёлкни по обложке, чтобы открыть плеер.</p></article></div></section>
+<section class="wrap faq" id="faq"><div><p class="kicker">СПРАВКА</p><h2>Вопросы</h2></div><div>
+<details open><summary>Как работают бесплатные два часа?</summary><p>Free включает управление музыкой, обложку, стандартную тему и базовые анимации. Сервер выделяет время работы блоками по 30 секунд, в том числе когда Pulse скрыт в трее. Для остановки выбери «Выход». После двух часов потребуется ключ Pro.</p></details>
+<details><summary>Где активировать ключ?</summary><p>Нажми PRO на развёрнутом острове или «Активировать Pro» в меню трея. Введи ключ в приложении. Он привяжется к одной установке Windows. Скачивать новый файл не нужно.</p></details>
+<details><summary>Что доступно в Pro?</summary><p>Свои темы и Liquid Glass, таймер, секундомер, мониторинг, избранное и карточки событий. Для FPS нужны RTSS и совместимая игра, для GPU — видеокарта NVIDIA. Telegram и Discord должны показывать системные баннеры Windows.</p></details>
+<details><summary>Почему остров пропал в игре?</summary><p>Выбери в игре оконный режим без рамки. В Pro дополнительно проверь пункт «Показывать поверх игр» в меню острова.</p></details>
+<details><summary>Для чего нужен интернет?</summary><p>Приложение передаёт серверу хеш идентификатора установки Windows для учёта времени, а в Pro также проверяет ключ. Сервер хранит привязку и остаток времени. Без подключения работа приостанавливается. Треки и тексты уведомлений на сервер лицензий не отправляются.</p></details>
+<details><summary>Как проверить файл?</summary><p>Версия 1.1.0 для Windows 11 x64. Файл без цифровой подписи издателя. Сравни SHA-256 скачанного EXE с этой суммой.</p><code>38654f59f1a5d1759f49b737a554f71631dcb2e82f943ff2cee9b3d06d99d953</code></details>
+</div></section></main>
+<footer class="wrap"><a class="brand" href="#home"><img src="logo.svg" alt="" width="25" height="25">Pulse Island</a><a href="https://t.me/Dark_Legendochka" target="_blank" rel="noopener noreferrer">Написать автору в Telegram ↗</a></footer>
+<dialog id="modal"><button aria-label="Закрыть" id="close">×</button><img alt="Увеличенный скриншот настроек"></dialog>
+</body></html>
