@@ -1,5 +1,7 @@
 # Pulse Island
 
+> **Pulse Island работает только с Яндекс Музыкой.** Spotify, VK Музыка и другие проигрыватели не поддерживаются.
+
 [Сайт проекта](https://okak37121-lang.github.io/pulse-island/) · [Скачать установщик 1.2.4](https://github.com/okak37121-lang/pulse-island/raw/refs/heads/main/PulseIslandSetup.exe) · [Обычный EXE](https://github.com/okak37121-lang/pulse-island/raw/refs/heads/main/PulseIslandPro.exe) · [Все выпуски](https://github.com/okak37121-lang/pulse-island/releases)
 
 Мини-плеер Яндекс Музыки для Windows 11 x64. Free и Pro работают в одном EXE. Пробный режим действует два часа на установку Windows и требует подключения к интернету. Ключ вводится только в программе.
