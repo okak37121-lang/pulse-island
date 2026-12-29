@@ -2,9 +2,15 @@
 
 > **Pulse Island работает только с Яндекс Музыкой.** Spotify, VK Музыка и другие проигрыватели не поддерживаются.
 
-[Сайт проекта](https://okak37121-lang.github.io/pulse-island/) · [Скачать установщик 1.2.5](https://github.com/okak37121-lang/pulse-island/raw/refs/heads/main/PulseIslandSetup.exe) · [Обычный EXE](https://github.com/okak37121-lang/pulse-island/raw/refs/heads/main/PulseIslandPro.exe) · [Все выпуски](https://github.com/okak37121-lang/pulse-island/releases)
+[Сайт проекта](https://okak37121-lang.github.io/pulse-island/) · [Скачать установщик 1.2.6](https://github.com/okak37121-lang/pulse-island/raw/refs/heads/main/PulseIslandSetup.exe) · [Обычный EXE](https://github.com/okak37121-lang/pulse-island/raw/refs/heads/main/PulseIslandPro.exe) · [Все выпуски](https://github.com/okak37121-lang/pulse-island/releases)
 
 Мини-плеер Яндекс Музыки для Windows 11 x64. Free и Pro работают в одном EXE. Пробный режим действует два часа на установку Windows и требует подключения к интернету. Ключ вводится в приложении или в официальном установщике Pulse.
+
+## Версия 1.2.6
+
+- Независимая настройка «Температура видеокарты» (Мониторинг): температура первой NVIDIA через NVML доступна на острове и без запущенной игры или Pulse Game, рядом с загрузкой GPU либо отдельно.
+- Проверка на RTX 4060: датчик вернул реальную температуру; переключатель, сохранение, совместное и независимое отображение прошли 16 проверок. Установщик проверен в изолированной папке.
+- SHA-256 установщика: `2fb7c88587a9e4023aad0b04741fa34aae00198e0c7d04b66df5f6166c3498ac`.
 
 ## Версия 1.2.5
 
@@ -45,6 +51,6 @@
 - Telegram/Discord: проверка видимых системных баннеров, без чтения истории; приложения должны использовать уведомления Windows.
 - Исправлены повторные попытки загрузки обновлений, смена Free/Pro и масштабирование панели показателей.
 
-С версии 1.1 скачай новый EXE один раз и закрой прежнюю версию через трей. Настройки и ключ сохраняются на компьютере. Для проверки актуального EXE SHA-256: `1c7ed1cb584bfe248d109bddc1df6600210d074a0a875e8179d4bd19c578fec8`.
+С версии 1.1 скачай новый EXE один раз и закрой прежнюю версию через трей. Настройки и ключ сохраняются на компьютере. Для проверки актуального EXE SHA-256: `c8e70e7bb1af821f3043d4a8a8ba81847dd30ad55fe73f028791ca1bd52fc2d7`.
 
 PresentMon — MIT, Intel Corporation; файлы лицензии и сторонних компонентов входят в программу. Реальные FPS зависят от прав Windows и активной игры.
